@@ -1,0 +1,50 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dataset (too large for git)
+dataset/
+
+# Model weights
+models/*.keras
+models/*.h5
+models/*.pb
+models/*.tflite
+
+# Logs
+logs/
+
+# Results (regenerated)
+results/
+
+# Figures (regenerated)
+figures/
+
+# Kaggle token
+.kaggle/
+kaggle.json
+
+# Temporary
+*.tmp
+*.bak
